@@ -1,0 +1,20 @@
+# Python cache & build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Local config
+.env
+
+# Data
+previous_openings.json
+
+# Logs
+*.log
